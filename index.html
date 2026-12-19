@@ -3,178 +3,600 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>K. M. Mehedi Hassan · AI Engineer & ML Researcher</title>
+<title>K. M. Mehedi Hassan · AI Engineer &amp; ML Researcher</title>
 <meta name="description" content="K. M. Mehedi Hassan: AI engineer and ML researcher building trustworthy LLM agents and benchmarks for Bengali and Bangladeshi business.">
-<meta property="og:title" content="K. M. Mehedi Hassan · AI Engineer & ML Researcher">
+<link rel="canonical" href="https://kmmehedihassan.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kmmehedihassan.github.io/">
+<meta property="og:title" content="K. M. Mehedi Hassan · AI Engineer &amp; ML Researcher">
 <meta property="og:description" content="Trustworthy LLM agents, Bengali NLP and graph learning.">
 <meta property="og:image" content="https://kmmehedihassan.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F5F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E5E5A'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EMH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Noto+Sans+Bengali:wght@500&amp;display=swap" rel="stylesheet">
+<script>
+  // Set the theme before paint: saved choice, else the system setting.
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
+    document.documentElement.classList.add('js');
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "K. M. Mehedi Hassan",
+  "jobTitle": "AI Engineer",
+  "worksFor": { "@type": "Organization", "name": "Datacrata" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Islamic University of Technology" },
+  "url": "https://kmmehedihassan.github.io/",
+  "image": "https://kmmehedihassan.github.io/og.jpg",
+  "sameAs": ["https://github.com/kmmehedihassan", "https://www.linkedin.com/in/mehedi-hassan-162908249/"]
+}
+</script>
 <style>
-body{margin:0;background:#F6F5F1}
-a{color:#0E5E5A}a:hover{color:#08403D}
-h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
+:root {
+  --bg: #F6F5F1; --surface: #FFFFFF; --surface-2: #EEECE6; --ink: #17191C; --body: #3A3F45;
+  --muted: #5C6168; --line: #DAD8D0; --accent: #0E5E5A; --accent-ink: #FFFFFF; --accent-soft: #DCEBE9;
+  --panel: #17191C; --panel-ink: #F6F5F1; --panel-muted: #C9CCD1;
+  --shadow: 0 1px 2px rgba(23,25,28,.04), 0 12px 32px rgba(23,25,28,.08);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #111315; --surface: #1A1D20; --surface-2: #22262A; --ink: #F1F2F3; --body: #C3C8CE;
+  --muted: #9AA1A9; --line: #2D3237; --accent: #5FC4B8; --accent-ink: #0B1F1D; --accent-soft: #17312F;
+  --panel: #1F3B39; --panel-ink: #F1F2F3; --panel-muted: #C3D3D1;
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px rgba(0,0,0,.35);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111315; --surface: #1A1D20; --surface-2: #22262A; --ink: #F1F2F3; --body: #C3C8CE;
+    --muted: #9AA1A9; --line: #2D3237; --accent: #5FC4B8; --accent-ink: #0B1F1D; --accent-soft: #17312F;
+    --panel: #1F3B39; --panel-ink: #F1F2F3; --panel-muted: #C3D3D1;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; transition: background .25s, color .25s; }
+h1, h2, h3 { font-family: 'Space Grotesk', Inter, sans-serif; color: var(--ink); }
+a { color: var(--accent); }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+img { max-width: 100%; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 8px; z-index: 100; }
+.skip:focus { left: 16px; }
+
+/* Nav */
+.nav { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid transparent; transition: border-color .2s; }
+.nav.scrolled { border-bottom-color: var(--line); }
+.nav .wrap { display: flex; align-items: center; gap: 24px; height: 72px; }
+.brand { font: 700 19px 'Space Grotesk', sans-serif; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.nav-links { display: flex; gap: 4px; margin-left: auto; }
+.nav-links a { color: var(--muted); text-decoration: none; font-size: 15px; font-weight: 500; padding: 10px 12px; border-radius: 999px; white-space: nowrap; transition: color .15s, background .15s; }
+.nav-links a:hover { color: var(--ink); }
+.nav-links a.active { color: var(--ink); background: var(--surface-2); }
+.icon-btn { flex: none; width: 44px; height: 44px; display: inline-grid; place-items: center; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.icon-btn:hover { border-color: var(--muted); }
+.icon-btn svg { width: 20px; height: 20px; }
+#theme { margin-left: 0; }
+.theme-sun { display: none; }
+:root[data-theme="dark"] .theme-sun { display: block; }
+:root[data-theme="dark"] .theme-moon { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-sun { display: block; }
+  :root:not([data-theme="light"]) .theme-moon { display: none; }
+}
+
+/* Hero */
+.hero { padding: 80px 0 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+.hero-text { flex: 999 1 560px; min-width: 0; }
+.eyebrow { margin: 0 0 20px; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.status { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 24px; padding: 6px 14px 6px 10px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); font-size: 14px; font-weight: 500; color: var(--body); }
+.status i { flex: none; width: 9px; height: 9px; border-radius: 50%; background: #1E9E6A; box-shadow: 0 0 0 4px color-mix(in srgb, #1E9E6A 22%, transparent); }
+h1 { margin: 0; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -.02em; font-weight: 700; }
+h1 em { font-style: normal; color: var(--accent); }
+.lead { margin: 28px 0 0; max-width: 640px; font-size: 19px; color: var(--body); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; align-items: center; }
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; text-decoration: none; border: 1px solid var(--ink); color: var(--ink); background: transparent; font: 600 16px Inter, sans-serif; cursor: pointer; transition: transform .15s, background .15s; }
+.btn:hover { transform: translateY(-1px); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn svg { width: 18px; height: 18px; }
+.social { display: inline-flex; gap: 8px; margin-left: 4px; }
+.portrait { flex: 1 1 280px; max-width: 360px; position: relative; z-index: 0; }
+.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 24px; box-shadow: var(--shadow); }
+.portrait::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border-radius: 24px; background: var(--accent-soft); z-index: -1; }
+.highlights { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); border: 1px solid var(--line); border-radius: 20px; background: var(--surface); overflow: hidden; }
+.highlights li { padding: 22px 24px; border-left: 1px solid var(--line); border-top: 1px solid var(--line); margin: -1px 0 0 -1px; }
+.highlights b { display: block; font: 600 18px/1.3 'Space Grotesk', sans-serif; color: var(--ink); }
+.highlights span { font-size: 14px; color: var(--muted); }
+
+/* Sections */
+section { padding: 96px 0 0; }
+.section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 32px; margin-bottom: 40px; }
+h2 { margin: 0; font-size: clamp(30px, 4vw, 40px); letter-spacing: -.01em; line-height: 1.1; }
+.kicker { margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.section-head p.sub { margin: 0; max-width: 520px; color: var(--body); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.paper { padding: 36px; display: flex; flex-direction: column; }
+.paper-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline; }
+.paper h3 { margin: 0; font-size: 28px; }
+.pill { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 600; white-space: nowrap; }
+.paper .meta { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+.paper .bn { font-family: 'Noto Sans Bengali', Inter, sans-serif; }
+.paper p.body { margin: 20px 0 0; color: var(--body); }
+.qs { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 15px; color: var(--body); }
+.qs li { display: flex; gap: 10px; }
+.qs li::before { content: "→"; color: var(--accent); font-weight: 600; }
+.more-research { display: flex; flex-wrap: wrap; gap: 40px; margin-top: 56px; align-items: flex-start; }
+.pub { flex: 1 1 300px; min-width: 0; padding: 28px; }
+.pub .title { margin: 0; font-weight: 600; color: var(--ink); }
+.pub .venue { margin: 12px 0 0; }
+.rlist-wrap { flex: 2 1 480px; min-width: 0; }
+.rlist { margin: 0; padding: 0; list-style: none; display: grid; gap: 22px; }
+.rlist strong { font-weight: 600; color: var(--ink); }
+.rlist .tag { color: var(--muted); font-size: 14px; }
+.rlist p { margin: 2px 0 0; color: var(--body); font-size: 16px; }
+.h3-small { margin: 0 0 16px; font: 600 13px Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+
+/* Timeline */
+.timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+.timeline > li { position: relative; padding: 0 0 44px 44px; display: flex; flex-wrap: wrap; gap: 4px 40px; }
+.timeline > li:last-child { padding-bottom: 0; }
+.timeline > li::before { content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+.timeline > li.edu::before { border-color: var(--muted); }
+.when { flex: 0 0 170px; margin: 2px 0 0; color: var(--muted); font-size: 15px; font-weight: 500; }
+.what { flex: 1 1 460px; min-width: 0; }
+.what h3 { margin: 0; font-size: 22px; }
+.what .org { margin: 2px 0 0; color: var(--body); }
+.what ul { margin: 14px 0 0; padding-left: 20px; color: var(--body); font-size: 16px; display: grid; gap: 6px; }
+
+/* Projects */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--body); font: 500 15px Inter, sans-serif; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.filters button:hover { border-color: var(--muted); }
+.filters button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.featured { display: flex; flex-wrap: wrap; overflow: hidden; margin-bottom: 20px; }
+.featured .shot { flex: 1 1 440px; min-width: 0; border-bottom: 0; }
+.featured .shot img { height: 100%; }
+.featured .info { flex: 1 1 340px; min-width: 0; padding: 40px; display: flex; flex-direction: column; justify-content: center; }
+.featured h3 { margin: 8px 0 0; font-size: 30px; }
+.projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+.project { overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s, border-color .2s; }
+.project:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+.project[hidden] { display: none; }
+.featured.project { flex-direction: row; }
+.shot { display: block; overflow: hidden; background: var(--surface-2); border-bottom: 1px solid var(--line); }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .4s; }
+.project:hover .shot img { transform: scale(1.03); }
+.project .info { padding: 24px 26px 26px; display: flex; flex-direction: column; flex: 1; }
+.project h3 { margin: 0; font-size: 21px; }
+.featured.project h3 { font-size: 30px; }
+.project p.desc { margin: 10px 0 0; color: var(--body); font-size: 16px; }
+.tech { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.tech li { padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--body); font-size: 13px; font-weight: 500; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: auto; padding-top: 18px; font-size: 15px; font-weight: 600; }
+.links a { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; text-decoration: none; }
+.links a:hover { text-decoration: underline; }
+.links svg { width: 15px; height: 15px; }
+
+/* Skills */
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.skill { padding: 28px; }
+.skill h3 { margin: 0 0 14px; font-size: 18px; }
+.skill .tech { margin: 0; }
+.certs { margin-top: 20px; padding: 28px; }
+.certs ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px 32px; font-size: 15px; color: var(--body); }
+.certs b { color: var(--ink); font-weight: 600; }
+
+/* Contact */
+.contact { margin: 96px 0 0; padding: 64px; background: var(--panel); color: var(--panel-ink); border-radius: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px; }
+.contact h2 { color: var(--panel-ink); font-size: clamp(32px, 4.5vw, 48px); }
+.contact p { margin: 16px 0 0; color: var(--panel-muted); max-width: 520px; }
+.contact .btn { border-color: var(--panel-ink); color: var(--panel-ink); }
+.contact .btn.primary { background: var(--panel-ink); color: var(--panel); }
+.contact .copied { font-size: 14px; color: var(--panel-muted); }
+footer { max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 40px 32px 48px; font-size: 14px; color: var(--muted); }
+footer a { color: var(--muted); }
+
+/* Scroll-in, only when JS is on and motion is welcome */
+@media (prefers-reduced-motion: no-preference) {
+  .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+  .js .reveal.in { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+@media (max-width: 760px) {
+  .nav-links { display: none; }
+  #theme { margin-left: auto; }
+}
+@media (max-width: 640px) {
+  .wrap, footer { padding-left: 20px; padding-right: 20px; }
+  .brand { font-size: 17px; }
+  .hero { padding-top: 40px; }
+  .contact { padding: 36px 28px; }
+  .featured .info, .paper { padding: 28px; }
+  .featured.project { flex-direction: column; }
+  .portrait::before { inset: 12px -10px -12px 12px; }
+  .when { flex-basis: 100%; }
+}
+@media print {
+  .nav, .filters, .icon-btn { display: none !important; }
+  .js .reveal { opacity: 1 !important; transform: none !important; }
+}
 </style>
-<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}@media (max-width:600px){#contact{padding:36px!important}}</style>
 </head>
 <body>
-<div style="background: #F6F5F1; color: #17191C; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; min-height: 100vh">
-<div style="max-width: 1120px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
+<a class="skip" href="#main">Skip to content</a>
 
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 28px 0; border-bottom: 1px solid #DAD8D0">
-<a href="#top" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #17191C; text-decoration: none">K. M. Mehedi Hassan</a>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 15px; font-weight: 500">
-<a href="#research" style="color: #3A3F45; text-decoration: none; padding: 10px 0">Research</a>
-<a href="#experience" style="color: #3A3F45; text-decoration: none; padding: 10px 0">Experience</a>
-<a href="#projects" style="color: #3A3F45; text-decoration: none; padding: 10px 0">Projects</a>
-<a href="#skills" style="color: #3A3F45; text-decoration: none; padding: 10px 0">Skills</a>
-<a href="#contact" style="color: #3A3F45; text-decoration: none; padding: 10px 0">Contact</a>
-</div>
-</nav>
-
-<header id="top" style="padding: 96px 0 88px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 999 1 560px; min-width: 0">
-<p style="margin: 0 0 20px; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #0E5E5A">AI Engineer · ML Researcher · Bangladesh</p>
-<h1 style="margin: 0; font-size: clamp(40px, 5vw, 60px); line-height: 1.02; letter-spacing: -0.02em; font-weight: 700">I study whether AI agents can be trusted with real business — in every language their customers speak.</h1>
-<p style="margin: 32px 0 0; max-width: 640px; font-size: 19px; color: #3A3F45">I build LLM agents and the systems that keep them reliable: tool calling, context engineering, guardrails, tracing and evals. I also do ML research on low-resource Bengali NLP, graph learning and complex networks.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px">
-<a href="#research" style="display: inline-block; padding: 14px 24px; background: #0E5E5A; color: #FFFFFF; border-radius: 999px; font-weight: 600; text-decoration: none">See my research</a>
-<a href="https://github.com/kmmehedihassan" style="display: inline-block; padding: 13px 23px; border: 1px solid #17191C; color: #17191C; border-radius: 999px; font-weight: 600; text-decoration: none">GitHub</a>
-</div>
-</div>
-<img src="photo.webp" alt="K. M. Mehedi Hassan" width="640" height="800" style="flex: 1 1 280px; max-width: 360px; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20px; display: block">
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">K. M. Mehedi Hassan</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="icon-btn" id="theme" type="button" aria-label="Dark theme" aria-pressed="false">
+      <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
 </header>
 
-<section id="research" style="padding: 80px 0; border-top: 1px solid #DAD8D0">
-<h2 style="margin: 0 0 12px; font-size: 40px; letter-spacing: -0.01em">Research</h2>
-<p style="margin: 0 0 48px; max-width: 680px; color: #3A3F45">Current focus: two papers on one shared harness, with mock business environments, multilingual scenarios and deterministic scoring from tool calls and final state.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
-<article style="background: #FFFFFF; border: 1px solid #DAD8D0; border-radius: 20px; padding: 36px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline">
-<h3 style="margin: 0; font-size: 28px">BanglaTau</h3>
-<span style="font-size: 13px; font-weight: 600; color: #0E5E5A">Preprint · Dec 2026</span>
-</div>
-<p style="margin: 6px 0 0; font-family: 'Noto Sans Bengali', sans-serif; color: #5C6168; font-size: 15px">বাংলা · Banglish · English</p>
-<p style="margin: 20px 0 0; color: #3A3F45">Do tool-using agents follow business policy when customers write in English, Bengali, romanized Bengali or Banglish? Measures success, pass^k and policy violations across languages, the failures behind the gap, and whether a language-aware guard closes it.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DAD8D0; border-radius: 20px; padding: 36px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline">
-<h3 style="margin: 0; font-size: 28px">BD-AgentComply</h3>
-<span style="font-size: 13px; font-weight: 600; color: #0E5E5A">In progress · Spring 2027</span>
-</div>
-<p style="margin: 6px 0 0; color: #5C6168; font-size: 15px">Legal compliance · with a lawyer</p>
-<p style="margin: 20px 0 0; color: #3A3F45">Do business agents take actions that break Bangladeshi law? Compares no grounding, the full act and retrieved statute sections, and tests a statute-grounded pre-action check that cuts violations without over-refusing.</p>
-</article>
+<main id="main" class="wrap">
+
+<div id="top" class="hero">
+  <div class="hero-text">
+    <p class="status"><i aria-hidden="true"></i>Open to AI engineering roles &amp; research collaborations</p>
+    <p class="eyebrow">AI Engineer · ML Researcher · Bangladesh</p>
+    <h1>I study whether AI agents can be trusted with real business — <em>in every language their customers speak.</em></h1>
+    <p class="lead">I build LLM agents and the systems that keep them reliable: tool calling, context engineering, guardrails, tracing and evals. I also do ML research on low-resource Bengali NLP, graph learning and complex networks.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">View my work
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn" href="#contact">Get in touch</a>
+      <span class="social">
+        <a class="icon-btn" href="https://github.com/kmmehedihassan" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+        <a class="icon-btn" href="https://www.linkedin.com/in/mehedi-hassan-162908249/" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      </span>
+    </div>
+  </div>
+  <div class="portrait">
+    <img src="photo.webp" alt="K. M. Mehedi Hassan" width="640" height="800" fetchpriority="high">
+  </div>
 </div>
 
-<div style="display: flex; flex-wrap: wrap; gap: 40px; margin-top: 64px">
-<div style="flex: 1 1 300px; min-width: 0">
-<h3 style="margin: 0 0 16px; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #5C6168; font-family: Inter, sans-serif">Published</h3>
-<p style="margin: 0; font-weight: 600">Occupant-Centered Lighting and Shading Control Using Machine Learning on a Low-Cost Microcontroller</p>
-<p style="margin: 4px 0 0; color: #0E5E5A; font-weight: 600; font-size: 15px">NCIM 2025</p>
-</div>
-<ul style="flex: 2 1 480px; min-width: 0; margin: 0; padding: 0; list-style: none; display: grid; gap: 20px">
-<li><strong style="font-weight: 600">Cross-lingual transfer for Bengali NLP</strong> <span style="color: #5C6168; font-size: 15px">· manuscript for ACM TALLIP</span><br><span style="color: #3A3F45; font-size: 16px">mBERT, XLM-R, MuRIL and BanglaBERT on NER, QA and sentiment. MuRIL reached 84.45 zero-shot NER F1; 100 labelled sentences lifted mBERT NER from 70.5 to 76.3 F1.</span></li>
-<li><strong style="font-weight: 600">Backprop-free graph learning</strong> <span style="color: #5C6168; font-size: 15px">· in progress, IEEE TKDE / TPAMI</span><br><span style="color: #3A3F45; font-size: 16px">SDF (sketched diffusion) and DRCF (a distributionally robust compatibility field with closed-form updates).</span></li>
-<li><strong style="font-weight: 600">Community detection</strong><br><span style="color: #3A3F45; font-size: 16px">Deep community detection on Cora, CiteSeer, DBLP and PubMed; node classification under heterophily.</span></li>
-<li><strong style="font-weight: 600">BEACON</strong> <span style="color: #5C6168; font-size: 15px">· drafted</span> and <strong style="font-weight: 600">KEEL</strong> <span style="color: #5C6168; font-size: 15px">· in progress</span><br><span style="color: #3A3F45; font-size: 16px">Calibrated open-vocabulary aerial search under an energy budget; spoofed-vessel detection by matching AIS tracks to SAR with unbalanced optimal transport.</span></li>
+<ul class="highlights reveal" aria-label="Highlights">
+  <li><b>AI Engineer</b><span>Datacrata · since Feb 2026</span></li>
+  <li><b>Published at NCIM 2025</b><span>ML on a low-cost microcontroller</span></li>
+  <li><b>2 papers in progress</b><span>BanglaTau · BD-AgentComply</span></li>
+  <li><b>B.Sc. in CSE</b><span>Islamic University of Technology</span></li>
 </ul>
-</div>
+
+<section id="research" aria-labelledby="research-h">
+  <div class="section-head reveal">
+    <div><p class="kicker">Research</p><h2 id="research-h">Trustworthy agents for emerging markets</h2></div>
+    <p class="sub">Two papers on one shared harness: mock business environments, multilingual scenarios and deterministic scoring from tool calls and final state.</p>
+  </div>
+  <div class="grid-2">
+    <article class="card paper reveal">
+      <div class="paper-top"><h3>BanglaTau</h3><span class="pill">Preprint · Dec 2026</span></div>
+      <p class="meta bn">বাংলা · Banglish · English</p>
+      <p class="body">Do tool-using agents follow business policy when customers write in English, Bengali, romanized Bengali or Banglish?</p>
+      <ul class="qs">
+        <li>Success, pass^k and policy violations across four languages</li>
+        <li>Which failures drive the gap</li>
+        <li>Whether a language-aware guard closes it</li>
+      </ul>
+    </article>
+    <article class="card paper reveal">
+      <div class="paper-top"><h3>BD-AgentComply</h3><span class="pill">In progress · Spring 2027</span></div>
+      <p class="meta">Legal compliance · with a lawyer</p>
+      <p class="body">Do business agents take actions that break Bangladeshi law?</p>
+      <ul class="qs">
+        <li>No grounding vs the full act vs retrieved statute sections</li>
+        <li>Effect of user language and Bengali law text</li>
+        <li>A statute-grounded pre-action check that cuts violations without over-refusing</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="more-research">
+    <div class="card pub reveal">
+      <h3 class="h3-small">Published</h3>
+      <p class="title">Occupant-Centered Lighting and Shading Control Using Machine Learning on a Low-Cost Microcontroller</p>
+      <p class="venue"><span class="pill">NCIM 2025</span></p>
+    </div>
+    <div class="rlist-wrap reveal">
+      <h3 class="h3-small">More research</h3>
+      <ul class="rlist">
+        <li><strong>Cross-lingual transfer for Bengali NLP</strong> <span class="tag">· manuscript for ACM TALLIP</span>
+          <p>mBERT, XLM-R, MuRIL and BanglaBERT on NER, QA and sentiment. MuRIL reached 84.45 zero-shot NER F1; 100 labelled sentences lifted mBERT NER from 70.5 to 76.3 F1.</p></li>
+        <li><strong>Backprop-free graph learning</strong> <span class="tag">· in progress, IEEE TKDE / TPAMI</span>
+          <p>SDF (sketched diffusion) and DRCF (a distributionally robust compatibility field with closed-form updates).</p></li>
+        <li><strong>Community detection</strong>
+          <p>Deep community detection on Cora, CiteSeer, DBLP and PubMed; node classification under heterophily.</p></li>
+        <li><strong>BEACON</strong> <span class="tag">· drafted</span> and <strong>KEEL</strong> <span class="tag">· in progress</span>
+          <p>Calibrated open-vocabulary aerial search under an energy budget; spoofed-vessel detection by matching AIS tracks to SAR with unbalanced optimal transport.</p></li>
+      </ul>
+    </div>
+  </div>
 </section>
 
-<section id="experience" style="padding: 80px 0; border-top: 1px solid #DAD8D0">
-<h2 style="margin: 0 0 48px; font-size: 40px; letter-spacing: -0.01em">Experience &amp; education</h2>
-<div style="display: grid; gap: 40px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px 40px">
-<p style="flex: 0 0 200px; margin: 0; color: #5C6168; font-size: 15px; font-weight: 500">Feb 2026 – Present</p>
-<div style="flex: 1 1 480px; min-width: 0">
-<h3 style="margin: 0; font-size: 22px">AI Engineer · <a href="https://github.com/Datacrata">Datacrata</a></h3>
-<ul style="margin: 12px 0 0; padding-left: 20px; color: #3A3F45; font-size: 16px; display: grid; gap: 6px">
-<li>Agent harnesses for customer-facing LLM assistants: tool calling over MCP and APIs, context and memory management, judge-and-repair guardrails, deterministic fact checks and full tracing.</li>
-<li>Agent evaluation with scenario suites and simulated users, catching regressions before release.</li>
-<li>Document AI pipelines that turn messy scans into schema-validated JSON with OCR and vision LLMs.</li>
-<li>ML and forecasting APIs in FastAPI with async PostgreSQL and role-based access control; internal tooling and real-time voice features.</li>
-</ul>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 40px">
-<p style="flex: 0 0 200px; margin: 0; color: #5C6168; font-size: 15px; font-weight: 500">May – Jun 2023</p>
-<div style="flex: 1 1 480px; min-width: 0">
-<h3 style="margin: 0; font-size: 22px">Cyber Security Intern · Beetles Cyber Security Ltd.</h3>
-<p style="margin: 8px 0 0; color: #3A3F45; font-size: 16px">Worked with the security team on cybersecurity tasks during a two-month internship.</p>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 40px">
-<p style="flex: 0 0 200px; margin: 0; color: #5C6168; font-size: 15px; font-weight: 500">2019 – 2024</p>
-<div style="flex: 1 1 480px; min-width: 0">
-<h3 style="margin: 0; font-size: 22px">B.Sc. in Computer Science and Engineering</h3>
-<p style="margin: 8px 0 0; color: #3A3F45; font-size: 16px">Islamic University of Technology (IUT)</p>
-</div>
-</div>
-</div>
+<section id="experience" aria-labelledby="exp-h">
+  <div class="section-head reveal"><div><p class="kicker">Experience</p><h2 id="exp-h">Experience &amp; education</h2></div></div>
+  <ol class="timeline">
+    <li class="reveal">
+      <p class="when">Feb 2026 – Present</p>
+      <div class="what">
+        <h3>AI Engineer</h3>
+        <p class="org"><a href="https://github.com/Datacrata">Datacrata</a></p>
+        <ul>
+          <li>Agent harnesses for customer-facing LLM assistants: tool calling over MCP and APIs, context and memory management, judge-and-repair guardrails, deterministic fact checks and full tracing.</li>
+          <li>Agent evaluation with scenario suites and simulated users, catching regressions before release.</li>
+          <li>Document AI pipelines that turn messy scans into schema-validated JSON with OCR and vision LLMs.</li>
+          <li>ML and forecasting APIs in FastAPI with async PostgreSQL and role-based access control; internal tooling and real-time voice features.</li>
+        </ul>
+      </div>
+    </li>
+    <li class="reveal">
+      <p class="when">May – Jun 2023</p>
+      <div class="what">
+        <h3>Cyber Security Intern</h3>
+        <p class="org">Beetles Cyber Security Ltd.</p>
+        <ul><li>Worked with the security team on cybersecurity tasks during a two-month internship.</li></ul>
+      </div>
+    </li>
+    <li class="edu reveal">
+      <p class="when">2019 – 2024</p>
+      <div class="what">
+        <h3>B.Sc. in Computer Science and Engineering</h3>
+        <p class="org">Islamic University of Technology (IUT)</p>
+      </div>
+    </li>
+  </ol>
 </section>
 
-<section id="projects" style="padding: 80px 0; border-top: 1px solid #DAD8D0">
-<h2 style="margin: 0 0 48px; font-size: 40px; letter-spacing: -0.01em">Selected projects</h2>
-<article style="background: #FFFFFF; border: 1px solid #DAD8D0; border-radius: 16px; overflow: hidden; display: flex; flex-wrap: wrap; margin-bottom: 20px">
-<a href="https://github.com/kmmehedihassan/trustagents" style="flex: 1 1 420px; min-width: 0; display: block"><img src="images/projects/trustbench.webp" alt="Terminal running TrustBench commands: validate, run, summarize and failures" width="960" height="600" loading="lazy" style="display: block; width: 100%; height: 100%; aspect-ratio: 16 / 10; object-fit: cover"></a>
-<div style="flex: 1 1 340px; min-width: 0; padding: 36px; display: flex; flex-direction: column; justify-content: center"><p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #5C6168">Featured · research</p><h3 style="margin: 8px 0 0; font-size: 28px"><a href="https://github.com/kmmehedihassan/trustagents" style="color: #17191C">TrustBench</a></h3><p style="margin: 4px 0 14px; font-size: 14px; color: #0E5E5A; font-weight: 600">Python · LLM APIs</p><p style="margin: 0; color: #3A3F45; font-size: 16px">The benchmark harness behind BanglaTau and BD-AgentComply: do tool-using agents follow business policy and Bangladeshi law when customers write in English, Bengali, romanized Bengali or Banglish? Deterministic scoring from tool calls, with simulated users.</p></div>
-</article>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px">
-<article style="background: #FFFFFF; border: 1px solid #DAD8D0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
-<a href="https://kmmehedihassan.github.io/exam-portal/" style="display: block; border-bottom: 1px solid #DAD8D0"><img src="images/projects/examportal.webp" alt="Online Exam Portal login page with student and teacher options" width="960" height="600" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 10"></a>
-<div style="padding: 24px 28px 28px"><h3 style="margin: 0; font-size: 21px"><a href="https://kmmehedihassan.github.io/exam-portal/" style="color: #17191C">Online Exam Portal</a></h3><p style="margin: 4px 0 12px; font-size: 14px; color: #0E5E5A; font-weight: 600">JavaScript · PostgreSQL</p><p style="margin: 0; color: #3A3F45; font-size: 16px">MCQ, short-answer and creative exams in Bangla with LaTeX math; teachers turn an uploaded paper into editable questions.</p><p style="margin: 12px 0 0; font-size: 15px"><a href="https://github.com/kmmehedihassan/exam-portal">Source code</a></p></div>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DAD8D0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
-<a href="https://kmmehedihassan.github.io/Jogaar/" style="display: block; border-bottom: 1px solid #DAD8D0"><img src="images/projects/jogaar.webp" alt="Jogaar home page: Small businesses, big dreams" width="960" height="600" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 10"></a>
-<div style="padding: 24px 28px 28px"><h3 style="margin: 0; font-size: 21px"><a href="https://kmmehedihassan.github.io/Jogaar/" style="color: #17191C">Jogaar</a></h3><p style="margin: 4px 0 12px; font-size: 14px; color: #0E5E5A; font-weight: 600">React · Node.js</p><p style="margin: 0; color: #3A3F45; font-size: 16px">Crowdfunding for small businesses in Bangladesh, with reward tiers and bKash, Nagad and card payments through SSLCommerz.</p></div>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DAD8D0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
-<a href="https://securemern.onrender.com" style="display: block; border-bottom: 1px solid #DAD8D0"><img src="images/projects/securemern.webp" alt="SecureMERN home page: Authentication done right" width="960" height="600" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 10"></a>
-<div style="padding: 24px 28px 28px"><h3 style="margin: 0; font-size: 21px"><a href="https://securemern.onrender.com" style="color: #17191C">SecureMERN</a></h3><p style="margin: 4px 0 12px; font-size: 14px; color: #0E5E5A; font-weight: 600">Express · MongoDB</p><p style="margin: 0; color: #3A3F45; font-size: 16px">Authentication done properly: authenticator 2FA, recovery codes, breached-password checks, device sessions and brute-force lockout.</p></div>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DAD8D0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
-<a href="https://kaizen-quote-website7.vercel.app" style="display: block; border-bottom: 1px solid #DAD8D0"><img src="images/projects/kaizen.webp" alt="Kaizen mood picker: How are you really feeling?" width="960" height="600" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 10"></a>
-<div style="padding: 24px 28px 28px"><h3 style="margin: 0; font-size: 21px"><a href="https://kaizen-quote-website7.vercel.app" style="color: #17191C">Kaizen</a></h3><p style="margin: 4px 0 12px; font-size: 14px; color: #0E5E5A; font-weight: 600">Next.js · LLMs</p><p style="margin: 0; color: #3A3F45; font-size: 16px">Private mood journal with an LLM companion on OpenAI, Groq, Hugging Face or a local Ollama model.</p></div>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DAD8D0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
-<a href="https://kmmehedihassan.github.io/Wandra/" style="display: block; border-bottom: 1px solid #DAD8D0"><img src="images/projects/wandra.webp" alt="Wandra home page: Your next journey starts here" width="960" height="600" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 10"></a>
-<div style="padding: 24px 28px 28px"><h3 style="margin: 0; font-size: 21px"><a href="https://kmmehedihassan.github.io/Wandra/" style="color: #17191C">Wandra</a></h3><p style="margin: 4px 0 12px; font-size: 14px; color: #0E5E5A; font-weight: 600">React</p><p style="margin: 0; color: #3A3F45; font-size: 16px">Travel booking for Bangladesh with live availability and online payment.</p></div>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DAD8D0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
-<a href="https://kmmehedihassan.github.io/ContestRadar/" style="display: block; border-bottom: 1px solid #DAD8D0"><img src="images/projects/contestradar.webp" alt="Contest Radar schedule with a countdown to the next contest" width="960" height="600" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 10"></a>
-<div style="padding: 24px 28px 28px"><h3 style="margin: 0; font-size: 21px"><a href="https://kmmehedihassan.github.io/ContestRadar/" style="color: #17191C">Contest Radar</a></h3><p style="margin: 4px 0 12px; font-size: 14px; color: #0E5E5A; font-weight: 600">React</p><p style="margin: 0; color: #3A3F45; font-size: 16px">Upcoming Codeforces, AtCoder, LeetCode and CodeChef rounds in your time zone, with reminders.</p></div>
-</article>
-</div>
+<section id="projects" aria-labelledby="proj-h">
+  <div class="section-head reveal">
+    <div><p class="kicker">Projects</p><h2 id="proj-h">Selected projects</h2></div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="ai" aria-pressed="false">AI &amp; LLMs</button>
+      <button type="button" data-filter="fullstack" aria-pressed="false">Full-stack</button>
+      <button type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
+    </div>
+  </div>
+
+  <article class="card featured project reveal" data-tags="ai">
+    <a class="shot" href="#research" tabindex="-1" aria-hidden="true"><img src="images/projects/trustbench.webp" alt="" width="960" height="600" loading="lazy"></a>
+    <div class="info">
+      <p class="kicker" style="margin: 0">Featured · research</p>
+      <h3>TrustBench</h3>
+      <p class="desc">The benchmark harness behind BanglaTau and BD-AgentComply: do tool-using agents follow business policy and Bangladeshi law when customers write in English, Bengali, romanized Bengali or Banglish? Deterministic scoring from tool calls, with simulated users.</p>
+      <ul class="tech"><li>Python</li><li>LLM APIs</li><li>pydantic</li><li>BM25 retrieval</li><li>pytest</li></ul>
+      <div class="links"><a href="#research">Read about the research <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </article>
+
+  <div class="projects">
+    <article class="card project reveal" data-tags="fullstack ai">
+      <a class="shot" href="https://kmmehedihassan.github.io/exam-portal/" tabindex="-1" aria-hidden="true"><img src="images/projects/examportal.webp" alt="" width="960" height="600" loading="lazy"></a>
+      <div class="info">
+        <h3>Online Exam Portal</h3>
+        <p class="desc">MCQ, short-answer and creative exams in Bangla with LaTeX math; teachers turn an uploaded paper into editable questions.</p>
+        <ul class="tech"><li>JavaScript</li><li>PostgreSQL</li><li>Supabase</li></ul>
+        <div class="links">
+          <a href="https://kmmehedihassan.github.io/exam-portal/">Live site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="https://github.com/kmmehedihassan/exam-portal">Code</a>
+        </div>
+      </div>
+    </article>
+    <article class="card project reveal" data-tags="fullstack">
+      <a class="shot" href="https://kmmehedihassan.github.io/Jogaar/" tabindex="-1" aria-hidden="true"><img src="images/projects/jogaar.webp" alt="" width="960" height="600" loading="lazy"></a>
+      <div class="info">
+        <h3>Jogaar</h3>
+        <p class="desc">Crowdfunding for small businesses in Bangladesh, with reward tiers and bKash, Nagad and card payments through SSLCommerz.</p>
+        <ul class="tech"><li>React</li><li>Node.js</li><li>SSLCommerz</li></ul>
+        <div class="links">
+          <a href="https://kmmehedihassan.github.io/Jogaar/">Live site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="https://github.com/kmmehedihassan/Jogaar">Code</a>
+        </div>
+      </div>
+    </article>
+    <article class="card project reveal" data-tags="fullstack">
+      <a class="shot" href="https://securemern.onrender.com" tabindex="-1" aria-hidden="true"><img src="images/projects/securemern.webp" alt="" width="960" height="600" loading="lazy"></a>
+      <div class="info">
+        <h3>SecureMERN</h3>
+        <p class="desc">Authentication done properly: authenticator 2FA, recovery codes, breached-password checks, device sessions and brute-force lockout.</p>
+        <ul class="tech"><li>Express</li><li>MongoDB</li><li>React</li><li>Node.js</li></ul>
+        <div class="links">
+          <a href="https://securemern.onrender.com">Live site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="https://github.com/kmmehedihassan/SecureMERN">Code</a>
+        </div>
+      </div>
+    </article>
+    <article class="card project reveal" data-tags="ai fullstack">
+      <a class="shot" href="https://kaizen-quote-website7.vercel.app" tabindex="-1" aria-hidden="true"><img src="images/projects/kaizen.webp" alt="" width="960" height="600" loading="lazy"></a>
+      <div class="info">
+        <h3>Kaizen</h3>
+        <p class="desc">Private mood journal with an LLM companion on OpenAI, Groq, Hugging Face or a local Ollama model.</p>
+        <ul class="tech"><li>Next.js</li><li>LLMs</li><li>Ollama</li></ul>
+        <div class="links">
+          <a href="https://kaizen-quote-website7.vercel.app">Live site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="https://github.com/kmmehedihassan/kaizen-quote-website">Code</a>
+        </div>
+      </div>
+    </article>
+    <article class="card project reveal" data-tags="frontend">
+      <a class="shot" href="https://kmmehedihassan.github.io/Wandra/" tabindex="-1" aria-hidden="true"><img src="images/projects/wandra.webp" alt="" width="960" height="600" loading="lazy"></a>
+      <div class="info">
+        <h3>Wandra</h3>
+        <p class="desc">Travel booking for Bangladesh with live availability and online payment.</p>
+        <ul class="tech"><li>React</li></ul>
+        <div class="links">
+          <a href="https://kmmehedihassan.github.io/Wandra/">Live site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="https://github.com/kmmehedihassan/Wandra">Code</a>
+        </div>
+      </div>
+    </article>
+    <article class="card project reveal" data-tags="frontend">
+      <a class="shot" href="https://kmmehedihassan.github.io/ContestRadar/" tabindex="-1" aria-hidden="true"><img src="images/projects/contestradar.webp" alt="" width="960" height="600" loading="lazy"></a>
+      <div class="info">
+        <h3>Contest Radar</h3>
+        <p class="desc">Upcoming Codeforces, AtCoder, LeetCode and CodeChef rounds in your time zone, with reminders.</p>
+        <ul class="tech"><li>React</li></ul>
+        <div class="links">
+          <a href="https://kmmehedihassan.github.io/ContestRadar/">Live site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="https://github.com/kmmehedihassan/ContestRadar">Code</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <p id="filter-status" class="sr-only" aria-live="polite"></p>
 </section>
 
-<section id="skills" style="padding: 80px 0; border-top: 1px solid #DAD8D0">
-<h2 style="margin: 0 0 40px; font-size: 40px; letter-spacing: -0.01em">Skills</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px 40px">
-<div><h3 style="margin: 0 0 8px; font-size: 18px">LLMs &amp; agents</h3><p style="margin: 0; color: #3A3F45; font-size: 16px">LangChain, LangGraph, LangSmith, Deep Agents, OpenAI Agents SDK, MCP, Claude Code, RAG, evals, guardrails, context engineering</p></div>
-<div><h3 style="margin: 0 0 8px; font-size: 18px">Machine learning</h3><p style="margin: 0; color: #3A3F45; font-size: 16px">PyTorch, Hugging Face Transformers, PEFT/LoRA, scikit-learn, CatBoost, GNNs (PyG, NetworkX), NLP, OCR</p></div>
-<div><h3 style="margin: 0 0 8px; font-size: 18px">Backend &amp; data</h3><p style="margin: 0; color: #3A3F45; font-size: 16px">Python, FastAPI, Django, Node.js, Express, PostgreSQL, MongoDB, Redis, pandas, Spark</p></div>
-<div><h3 style="margin: 0 0 8px; font-size: 18px">Frontend &amp; tools</h3><p style="margin: 0; color: #3A3F45; font-size: 16px">React, Next.js, TypeScript, React Native (Expo), Docker, Git, GitHub Actions, Linux</p></div>
-<div><h3 style="margin: 0 0 8px; font-size: 18px">Languages</h3><p style="margin: 0; color: #3A3F45; font-size: 16px">Python, JavaScript/TypeScript, Java, C++, SQL · Bengali, English</p></div>
-<div><h3 style="margin: 0 0 8px; font-size: 18px">Certifications</h3><p style="margin: 0; color: #3A3F45; font-size: 16px">LangChain Academy, Anthropic Academy, Hugging Face, Microsoft Applied Skills, Google Cloud (2026). In progress: AWS ML Engineer, GCP Professional ML Engineer</p></div>
-</div>
+<section id="skills" aria-labelledby="skills-h">
+  <div class="section-head reveal"><div><p class="kicker">Skills</p><h2 id="skills-h">What I work with</h2></div></div>
+  <div class="skills">
+    <div class="card skill reveal"><h3>LLMs &amp; agents</h3><ul class="tech"><li>LangChain</li><li>LangGraph</li><li>LangSmith</li><li>Deep Agents</li><li>OpenAI Agents SDK</li><li>MCP</li><li>Claude Code</li><li>RAG</li><li>Evals</li><li>Guardrails</li><li>Context engineering</li></ul></div>
+    <div class="card skill reveal"><h3>Machine learning</h3><ul class="tech"><li>PyTorch</li><li>Transformers</li><li>PEFT / LoRA</li><li>scikit-learn</li><li>CatBoost</li><li>PyG</li><li>NetworkX</li><li>NLP</li><li>OCR</li></ul></div>
+    <div class="card skill reveal"><h3>Backend &amp; data</h3><ul class="tech"><li>Python</li><li>FastAPI</li><li>Django</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>pandas</li><li>Spark</li></ul></div>
+    <div class="card skill reveal"><h3>Frontend &amp; tools</h3><ul class="tech"><li>React</li><li>Next.js</li><li>TypeScript</li><li>React Native (Expo)</li><li>Docker</li><li>Git</li><li>GitHub Actions</li><li>Linux</li></ul></div>
+    <div class="card skill reveal"><h3>Languages</h3><ul class="tech"><li>Python</li><li>JavaScript / TypeScript</li><li>Java</li><li>C++</li><li>SQL</li><li>Bengali</li><li>English</li></ul></div>
+  </div>
+  <div class="card certs reveal">
+    <h3 class="h3-small">Certifications</h3>
+    <ul>
+      <li><b>LangChain Academy</b> (2026): LangChain, Deep Agents, evals, Agent Server, monitoring production agents</li>
+      <li><b>Anthropic Academy</b> (2026): Claude Code in Action, Model Context Protocol, AI Fluency</li>
+      <li><b>Hugging Face</b>: LLM Course, AI Agents Course, MCP Course</li>
+      <li><b>Microsoft &amp; Google Cloud</b> (2026): generative AI chat app (Applied Skills); Introduction to Generative AI</li>
+      <li><b>Udemy (Ed Donner)</b>: AI Engineer Core Track and Agentic Track</li>
+      <li><b>In progress</b>: AWS Certified ML Engineer – Associate; Google Cloud Professional ML Engineer</li>
+    </ul>
+  </div>
 </section>
 
-<section id="contact" style="margin: 0 0 64px; padding: 64px; background: #17191C; color: #F6F5F1; border-radius: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
-<div style="flex: 999 1 420px; min-width: 0">
-<h2 style="margin: 0; font-size: 44px; letter-spacing: -0.01em">Let’s work together.</h2>
-<p style="margin: 16px 0 0; color: #C9CCD1; max-width: 520px">Open to AI engineering roles, research collaborations, reviewers for Bengali scenarios, and legal experts in Bangladeshi law.</p>
+<div id="contact" class="contact reveal">
+  <div style="flex: 999 1 420px; min-width: 0">
+    <h2>Let’s work together.</h2>
+    <p>Open to AI engineering roles, research collaborations, reviewers for Bengali scenarios, and legal experts in Bangladeshi law.</p>
+  </div>
+  <div class="actions" style="margin: 0">
+    <a class="btn primary" href="mailto:mehedihassan411378@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email me</a>
+    <button class="btn" type="button" id="copy-email" data-email="mehedihassan411378@gmail.com">Copy email</button>
+    <a class="btn" href="https://www.linkedin.com/in/mehedi-hassan-162908249/">LinkedIn</a>
+    <span class="copied" id="copied" aria-live="polite"></span>
+  </div>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="mailto:mehedihassan411378@gmail.com" style="display: inline-block; padding: 14px 24px; background: #F6F5F1; color: #17191C; border-radius: 999px; font-weight: 600; text-decoration: none">Email me</a>
-<a href="https://github.com/kmmehedihassan" style="display: inline-block; padding: 13px 23px; border: 1px solid #F6F5F1; color: #F6F5F1; border-radius: 999px; font-weight: 600; text-decoration: none">GitHub</a>
-<a href="https://www.linkedin.com/in/mehedi-hassan-162908249/" style="display: inline-block; padding: 13px 23px; border: 1px solid #F6F5F1; color: #F6F5F1; border-radius: 999px; font-weight: 600; text-decoration: none">LinkedIn</a>
-</div>
-</section>
 
-<footer style="padding: 0 0 48px; font-size: 14px; color: #5C6168">© 2026 K. M. Mehedi Hassan</footer>
-</div>
-</div>
+</main>
+
+<footer>
+  <span>© 2026 K. M. Mehedi Hassan</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+
+  // Theme toggle
+  var themeBtn = document.getElementById('theme');
+  var metas = document.querySelectorAll('meta[name="theme-color"]');
+  var mq = matchMedia('(prefers-color-scheme: dark)');
+  function isDark() {
+    var t = root.dataset.theme;
+    return t ? t === 'dark' : mq.matches;
+  }
+  function sync() {
+    if (root.dataset.theme) metas.forEach(function (m) { m.setAttribute('content', isDark() ? '#111315' : '#F6F5F1'); m.removeAttribute('media'); });
+    themeBtn.setAttribute('aria-pressed', isDark() ? 'true' : 'false');
+  }
+  themeBtn.addEventListener('click', function () {
+    var next = isDark() ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) {}
+    sync();
+  });
+  if (mq.addEventListener) mq.addEventListener('change', sync);
+  sync();
+
+  // Nav border on scroll + active section
+  var nav = document.getElementById('nav');
+  function onScroll() { nav.classList.toggle('scrolled', scrollY > 8); }
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  var links = {};
+  document.querySelectorAll('.nav-links a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting || !links[e.target.id]) return;
+        Object.keys(links).forEach(function (k) { links[k].classList.remove('active'); links[k].removeAttribute('aria-current'); });
+        links[e.target.id].classList.add('active');
+        links[e.target.id].setAttribute('aria-current', 'true');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) spy.observe(s); });
+
+    var rev = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); rev.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach(function (el) { rev.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
+
+  // Project filters
+  var buttons = document.querySelectorAll('.filters button');
+  var cards = document.querySelectorAll('#projects .project');
+  var status = document.getElementById('filter-status');
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.dataset.filter, shown = 0;
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      cards.forEach(function (c) {
+        var on = f === 'all' || c.dataset.tags.split(' ').indexOf(f) !== -1;
+        c.hidden = !on;
+        if (on) { shown++; c.classList.add('in'); }
+      });
+      status.textContent = shown + ' project' + (shown === 1 ? '' : 's') + ' shown';
+    });
+  });
+
+  // Copy email
+  var copyBtn = document.getElementById('copy-email'), copied = document.getElementById('copied');
+  copyBtn.addEventListener('click', function () {
+    var email = copyBtn.dataset.email;
+    var p = navigator.clipboard ? navigator.clipboard.writeText(email) : Promise.reject();
+    p.then(function () { copied.textContent = 'Copied!'; }, function () { copied.textContent = email; })
+     .then(function () { setTimeout(function () { copied.textContent = ''; }, 2500); });
+  });
+})();
+</script>
 </body>
 </html>
